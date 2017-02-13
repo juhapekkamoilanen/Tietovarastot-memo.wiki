@@ -35,7 +35,7 @@ Sales of 4 types of cars:
 | ALL   | ALL  | ALL   | 290   |
 
 ALL = `null`  
-_**Note the un-symmetry:** no aggregations by color (only year)
+_**Note the un-symmetry:** no aggregations by color (only year)_
 
 > `SQL`?
 
